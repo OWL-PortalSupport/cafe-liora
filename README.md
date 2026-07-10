@@ -3,7 +3,7 @@
 Cafe Liora は、街角のベーカリーカフェを想定したシングルページアプリケーションです。  
 落ち着いた色合い、写真を中心にしたレイアウト、モバイルでの操作性を意識して制作しています。
 
-公開 URL: [https://kimpm78.github.io/cafe-liora/](https://kimpm78.github.io/cafe-liora/)
+公開 URL: [https://OWL-PortalSupport.github.io/cafe-liora/](https://OWL-PortalSupport.github.io/cafe-liora/)
 
 ## コンセプト
 
